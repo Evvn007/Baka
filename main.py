@@ -39,7 +39,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-TOKEN = "8634989453:AAFJ0AxdgO4bDDxjOrZZRBiRButdO1WSm18"
+TOKEN = "9213172247:AAEnwIJOrY6RVIM17Jz56kPMUScPiECplv0"
 
 OWNERS = ['fucker_light', 'destroyer_speedy', 'light_speedi', 'archol']
 
