@@ -41,7 +41,7 @@ logger = logging.getLogger(__name__)
 
 TOKEN = "8916485324:AAH-jpDp91idwjslID8jn72cWaDxnLSMXIA"
 
-OWNERS = ['fucker_light', 'destroyer_speedy', 'light_speedi', 'archol']
+OWNERS = [cyber_hrx7]
 
 GIFT_ITEMS = {
     'rose':       {'emoji': '🌹', 'price': 500,  'name': 'Rᴏꜱᴇ'},
